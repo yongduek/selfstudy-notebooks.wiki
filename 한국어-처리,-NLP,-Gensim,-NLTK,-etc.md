@@ -1,0 +1,8 @@
+
+**한국어와 NLTK, Gensim의 만남 by lucypark/ 박은정**
+- https://www.pycon.kr/2015/program/36
+- https://www.slideshare.net/lucypark/nltk-gensim
+
+[한국어 어휘의미망 Korean WordNet by Pusan Univ.](http://korlex.pusan.ac.kr)
+
+[**NLTK 3.2.5 documentation**](https://www.nltk.org/index.html)
