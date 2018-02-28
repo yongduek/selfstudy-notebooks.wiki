@@ -6,3 +6,7 @@
 [한국어 어휘의미망 Korean WordNet by Pusan Univ.](http://korlex.pusan.ac.kr)
 
 [**NLTK 3.2.5 documentation**](https://www.nltk.org/index.html)
+
+
+[**김현중: 노가다 없는 텍스트 분석을 위한 한국어 NLP**](https://www.youtube.com/watch?v=dxkbvZmbLWc)
+
