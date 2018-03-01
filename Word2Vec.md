@@ -1,11 +1,11 @@
 
 ** **한줄 요약: gensim 에서 skip-gram 으로 학습하여 사용하라.** **
 
-# [word2vec 으로 문장분류하기](https://ratsgo.github.io/natural%20language%20processing/2017/03/08/word2vec)
+# [word2vec 으로 문장분류하기 (ratsgo.github.io)](https://ratsgo.github.io/natural%20language%20processing/2017/03/08/word2vec)
 
-# [word2vec (DL4J)](https://deeplearning4j.org/kr/word2vec)
+# [word2vec (deeplearning4j.org)](https://deeplearning4j.org/kr/word2vec)
 
-# 아래는 [word2vec 관련 이론 정리](https://shuuki4.wordpress.com/2016/01/27/word2vec-관련-이론-정리/) 에서 카피한 내용.
+# 아래는 [word2vec 관련 이론 정리 (shuuki4.wordpress.com)](https://shuuki4.wordpress.com/2016/01/27/word2vec-관련-이론-정리/) 에서 카피한 내용.
 
 # DEEP LEARNING
 # word2vec 관련 이론 정리
