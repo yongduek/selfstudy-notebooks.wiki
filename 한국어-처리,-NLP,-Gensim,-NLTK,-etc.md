@@ -7,6 +7,9 @@
 
 [**NLTK 3.2.5 documentation**](https://www.nltk.org/index.html)
 
-
 [**김현중: 노가다 없는 텍스트 분석을 위한 한국어 NLP**](https://www.youtube.com/watch?v=dxkbvZmbLWc)
+
+[한글 감성 분석](https://github.com/hoho0443/classify_comment_emotion)
+
+[김현중, soy, soynlp, soy spacing, soy clustering, customized_konlpy](https://github.com/lovit)
 
