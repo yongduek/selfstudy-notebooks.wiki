@@ -13,3 +13,9 @@
 [김현중, soy, soynlp, soy spacing, soy clustering, customized_konlpy](https://github.com/lovit)
 
 [김현중: 노가다 없는 텍스트 분석을 위한 한국어 NLP](https://www.youtube.com/watch?v=dxkbvZmbLWc)
+
+Ubuntu anaconda
+```
+$ pip install konlpy
+$ conda install -c conda-forge jpype1
+```
